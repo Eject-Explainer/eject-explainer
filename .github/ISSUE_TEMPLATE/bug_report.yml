@@ -1,0 +1,18 @@
+name: Bug report
+description: Something does not work
+labels: [bug]
+body:
+  - type: input
+    attributes:
+      label: App and Windows version
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Error details or log
+      description: Help > Copy error details, or app.log from Help > Open log folder. Remove personal paths first.
